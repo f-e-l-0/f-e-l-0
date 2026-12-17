@@ -4,7 +4,7 @@ Backend engineer — Java, Spring Boot, distributed systems.
 
 I work on the server side of things: API design, data modelling, and keeping services fast and predictable under load. I care most about code that's still easy to reason about six months after it ships.
 
-Nairobi, Kenya · [LinkedIn](https://linkedin.com/in/felix-odero-4b5b81350) · felixochiengodero40@gmail.com
+Nairobi, Kenya · [LinkedIn](https://linkedin.com/in/felix-odero-4b5b81350) · felixodero980@gmail.com
 
 ---
 
